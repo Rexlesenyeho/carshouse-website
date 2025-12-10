@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars House Maseru | Premium Car Dealership Lesotho | Best Prices & Service</title>
+    <meta name="description" content="Cars House Maseru - Best car dealership in Lesotho. New & used cars, clearing agent services, registration, financing. Honda, VW, BMW, Audi, Toyota available.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <i class="fas fa-car"></i>
+                    <div>CARS<span>HOUSE</span></div>
+                </a>
+                
+                <div class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#cars">Cars</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                
+                <div class="contact-header">
+                    <a href="https://wa.me/26658739222" target="_blank">
+                        <i class="fab fa-whatsapp"></i> +266 5873 9222
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Welcome to Cars House Maseru</h1>
+            <p>Your premier destination for quality vehicles in Lesotho. Best prices, best cars, best service. We don't just sell cars - we provide complete automotive solutions from import to maintenance.</p>
+            <div class="cta-buttons">
+                <a href="#cars" class="cta-button">
+                    <i class="fas fa-car"></i> View Our Cars
+                </a>
+                <a href="#contact" class="cta-button secondary">
+                    <i class="fas fa-phone-alt"></i> Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Comprehensive Services</h2>
+                <p>Complete automotive solutions under one roof</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-ship"></i>
+                    <h3>Vehicle Import & Clearing</h3>
+                    <p>Expert customs clearance from South Africa, Japan, Dubai, UK with all paperwork handled.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-file-contract"></i>
+                    <h3>Registration & Licensing</h3>
+                    <p>Full vehicle registration, roadworthy certification, and license plates done efficiently.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-car-side"></i>
+                    <h3>Car Sales</h3>
+                    <p>Quality new and pre-owned vehicles with comprehensive inspections and warranty options.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Mechanical Services</h3>
+                    <p>Full workshop for repairs, servicing, upgrades, and custom modifications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-car"></i>
+                    <div class="stat-number">150+</div>
+                    <p>Cars Sold</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <div class="stat-number">98%</div>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-cogs"></i>
+                    <div class="stat-number">24/7</div>
+                    <p>Support Available</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-award"></i>
+                    <div class="stat-number">5+</div>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cars Section -->
+    <section id="cars">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Vehicles</h2>
+                <p>Quality cars at competitive prices. All prices in Maloti (M)</p>
+            </div>
+            
+            <div class="cars-header">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Cars</button>
+                    <button class="filter-btn" data-filter="VW">Volkswagen</button>
+                    <button class="filter-btn" data-filter="Toyota">Toyota</button>
+                    <button class="filter-btn" data-filter="BMW">BMW</button>
+                    <button class="filter-btn" data-filter="Budget">Budget Friendly</button>
+                </div>
+                <div class="cars-count">
+                    <i class="fas fa-info-circle"></i> <span id="carsCount">21</span> Vehicles Available
+                </div>
+            </div>
+            
+            <div class="cars-grid" id="carsContainer">
+                <!-- Cars will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch for inquiries, test drives, or services</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="contact-details">
+                            <h4>Visit Our Showroom</h4>
+                            <p>Maseru Central, Opposite Maseru Mall<br>Lesotho</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div class="contact-details">
+                            <h4>Call Us</h4>
+                            <p>+266 5873 9222<br>+266 2231 4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-details">
+                            <h4>Email Us</h4>
+                            <p>info@carshouse.co.ls<br>sales@carshouse.co.ls</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p>+266 5873 9222<br>Instant response during business hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://facebook.com/carshousemaseru" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com/carshousels" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/26658739222" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:info@carshouse.co.ls" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Business Hours</h3>
+                    <div class="business-hours">
+                        <p><strong>Monday - Friday:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Saturday:</strong> 9:00 AM - 4:00 PM</p>
+                        <p><strong>Sunday:</strong> 10:00 AM - 2:00 PM</p>
+                    </div>
+                    
+                    <h3>Why Choose Us</h3>
+                    <ul class="benefits-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Free test drives available</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Finance options available</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Full service history on all cars</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Warranty on all vehicles</span>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://wa.me/26658739222?text=Hi! I'd like to book a test drive or inquire about a car." 
+                       target="_blank" class="btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Message Us on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-car"></i>
+                        CARS HOUSE
+                    </div>
+                    <p>Your trusted automotive partner in Lesotho. Quality vehicles, exceptional service, and complete automotive solutions.</p>
+                    <p class="footer-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Maseru Central, Lesotho
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#cars">Available Cars</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#services">Car Sales</a></li>
+                        <li><a href="#services">Vehicle Import</a></li>
+                        <li><a href="#services">Registration</a></li>
+                        <li><a href="#services">Mechanical Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +266 5873 9222</li>
+                        <li><i class="fas fa-envelope"></i> info@carshouse.co.ls</li>
+                        <li><i class="fab fa-whatsapp"></i> WhatsApp: +266 5873 9222</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sun: 8AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 Cars House Maseru. All rights reserved. Created by Growth Consulting, Lesotho.</p>
+                <p>Proudly serving Lesotho since 2020</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/cars-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
